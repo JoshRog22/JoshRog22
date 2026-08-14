@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Joshua Rogers 👋
 
-<!--
-**JoshRog22/JoshRog22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Information Systems student with a background in healthcare, military operations, and technology. I enjoy using technical and analytical skills to solve practical problems, improve processes, and build useful applications.
 
-Here are some ideas to get you started:
+My work includes web development, database-driven applications, mobile development, and programming projects using a variety of technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & Skills
+
+* **Web:** HTML, CSS, JavaScript, Bootstrap, Vue.js
+* **Backend & Databases:** PHP, MySQL, PDO
+* **Programming:** Java, Python, Kotlin
+* **Mobile:** Android, Jetpack Compose
+* **Tools:** Git, GitHub, XAMPP, phpMyAdmin
+
+## 💻 What I'm Working On
+
+I'm continuing to expand my programming and application development skills while completing my degree in Computer Information Systems.
+
+My repositories below highlight projects involving web applications, databases, mobile development, user interfaces, and practical problem-solving.
+
+## 🔗 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/josh-rogers-7560b3140)
