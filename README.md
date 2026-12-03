@@ -1,7 +1,7 @@
 
 # Hi, I'm Joshua Rogers 👋
 
-I'm a U.S. Air Force veteran with over 15 years of combined experience in military technical operations and healthcare, complemented by a B.S. in Computer Information Systems from Austin Peay State University (December 2026).
+I'm a U.S. Air Force veteran with over 15 years of combined experience in military technical operations and healthcare, complemented by a B.S. in Computer Information Systems from Austin Peay State University.
 
 My professional background includes technical troubleshooting, team leadership, maintenance information systems, security administration, quality assurance, and operational process improvement.
 
